@@ -16,9 +16,9 @@
 ### 1. 获取文件
 
 ```bash
-git clone https://github.com/<OWNER>/recallforge-skill.git
+git clone https://github.com/Flysnow206/recallforge-skill.git
 # 或直接下载 zip:
-# https://github.com/<OWNER>/recallforge-skill/archive/refs/heads/main.zip
+# https://github.com/Flysnow206/recallforge-skill/archive/refs/heads/main.zip
 ```
 
 ### 2. 放进宿主的技能目录
